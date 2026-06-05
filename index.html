@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoundCraft Studio | Профессиональная запись звука в Москве</title>
+  <meta name="description" content="Студия звукозаписи полного цикла: запись вокала, инструментов, подкастов, сведение и мастеринг. Топовое оборудование, опытные инженеры.">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="bg-wrapper">
+    <div class="bg-gradient-orb orb-1"></div>
+    <div class="bg-gradient-orb orb-2"></div>
+    <div class="bg-gradient-orb orb-3"></div>
+    <div class="bg-wave-container">
+      <svg class="bg-wave" viewBox="0 0 1200 200" preserveAspectRatio="none">
+        <path d="M0,100 C150,50 350,150 600,100 C850,50 1050,150 1200,100 L1200,200 L0,200 Z" fill="url(#waveGradient)"></path>
+        <defs>
+          <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:var(--accent-primary);stop-opacity:0.15"></stop>
+            <stop offset="50%" style="stop-color:var(--accent-secondary);stop-opacity:0.1"></stop>
+            <stop offset="100%" style="stop-color:var(--accent-tertiary);stop-opacity:0.15"></stop>
+          </linearGradient>
+        </defs>
+      </svg>
+      <svg class="bg-wave bg-wave-2" viewBox="0 0 1200 200" preserveAspectRatio="none">
+        <path d="M0,150 C200,100 400,200 600,150 C800,100 1000,200 1200,150 L1200,200 L0,200 Z" fill="url(#waveGradient2)"></path>
+        <defs>
+          <linearGradient id="waveGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:var(--accent-tertiary);stop-opacity:0.1"></stop>
+            <stop offset="50%" style="stop-color:var(--accent-primary);stop-opacity:0.08"></stop>
+            <stop offset="100%" style="stop-color:var(--accent-secondary);stop-opacity:0.1"></stop>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <div class="bg-pulse-dots"></div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader__wave"><span></span><span></span><span></span><span></span><span></span></div>
+    <p class="loader__text">Загрузка студии...</p>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">SoundCraft<span class="dot">.</span></a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active">Главная</a></li>
+          <li><a href="#about" class="nav__link">О нас</a></li>
+          <li><a href="#services" class="nav__link">Услуги</a></li>
+          <li><a href="#portfolio" class="nav__link">Портфолио</a></li>
+          <li><a href="#team" class="nav__link">Команда</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero__content">
+        <span class="hero__badge">🎧 Студия полного цикла в Ставрополе</span>
+        <h1 class="hero__title">Звук, который <span class="gradient-text">зажигает</span> сердца</h1>
+        <p class="hero__subtitle" id="typingText">Профессиональная запись, сведение и мастеринг в студии с топовым оборудованием и акустикой мирового уровня</p>
+        <div class="hero__actions">
+          <a href="#services" class="btn btn--primary">Выбрать услугу</a>
+          <a href="#portfolio" class="btn btn--secondary">Слушать примеры</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><span class="stat__value">500+</span><span class="stat__label">завершённых проектов</span></div>
+          <div class="stat"><span class="stat__value">8+</span><span class="stat__label">лет опыта</span></div>
+          <div class="stat"><span class="stat__value">4.9</span><span class="stat__label">рейтинг клиентов</span></div>
+        </div>
+      </div>
+      <div class="hero__floating">
+        <div class="floating-icon icon-1">🎙️</div>
+        <div class="floating-icon icon-2">🎧</div>
+        <div class="floating-icon icon-3">🎛️</div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about__inner">
+        <div class="about__text reveal">
+          <span class="section__subtitle">О студии</span>
+          <h2 class="section__title">Пространство, где рождаются хиты</h2>
+          <p class="about__intro">SoundCraft — это не просто студия, это творческая экосистема для артистов, подкастеров и саунд-дизайнеров. Мы объединяем техническую точность инженерного подхода с безграничной свободой творчества.</p>
+          <div class="features-grid">
+            <div class="feature"><span class="feature__icon">🔇</span><div><h4>Идеальная акустика</h4><p>45 м² с плавающими полами, многополосной шумоизоляцией и климат-контролем</p></div></div>
+            <div class="feature"><span class="feature__icon">🎚️</span><div><h4>Топовое оборудование</h4><p>Микрофоны Neumann, AKG, предусилители Universal Audio, мониторы Genelec</p></div></div>
+            <div class="feature"><span class="feature__icon">💻</span><div><h4>Гибкий софт</h4><p>Работаем в Pro Tools, Logic Pro, Ableton Live — под ваш workflow</p></div></div>
+          </div>
+          <a href="#contacts" class="btn btn--outline">Записаться на экскурсию</a>
+        </div>
+        <div class="about__media reveal">
+          <div class="media-gallery">
+            <img src="images/86f12fc7b83673490761632b6db95cc4.jpg" alt="Control Room" class="gallery-img main" loading="lazy" decoding="async">
+            <img src="images/i.webp" alt="Live Room" class="gallery-img" loading="lazy" decoding="async">
+            <img src="images/orig.webp" alt="Оборудование" class="gallery-img" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === ИЗМЕНЁННЫЙ БЛОК УСЛУГ === -->
+    <section id="services" class="section services">
+      <div class="container">
+        <span class="section__subtitle reveal">Что мы предлагаем</span>
+        <h2 class="section__title reveal">Наши услуги</h2>
+        <p class="section__desc reveal">Полный цикл производства звука — от идеи до релиза на всех платформах</p>
+        <div class="services__grid">
+          
+          <div class="card reveal" data-service="0">
+            <div class="card__image">
+              <img src="images/original_66574538b84401530d108a20_675462d609f340.99717608.avif" alt="Запись вокала" class="card__photo">
+            </div>
+            <div class="card__content">
+              <span class="card__tag">Популярное</span>
+              <h3>Запись вокала</h3>
+              <p>Профессиональная запись вокальных партий с работой над дикцией, подачей и эмоциями. Идеальная акустика для любого жанра — от рэпа до оперы.</p>
+              <ul class="card__list"><li>✓ Работа с дикцией и дыханием</li><li>✓ Компинг и редактирование</li><li>✓ Базовая обработка в реальном времени</li></ul>
+              <span class="card__price">от 2 000 ₽/час</span>
+            </div>
+          </div>
+
+          <div class="card reveal" data-service="1">
+            <div class="card__image">
+              <img src="images/3.webp" alt="Запись инструментов" class="card__photo">
+            </div>
+            <div class="card__content">
+              <h3>Запись инструментов</h3>
+              <p>Многоканальная запись живых инструментов: гитары, бас, клавишные, ударные, струнные. Двойная микрофонная техника для объёмного звучания.</p>
+              <ul class="card__list"><li>✓ Drum recording с room-микрофонами</li><li>✓ DI + amp simulation для гитар</li><li>✓ Запись оркестровых секций</li></ul>
+              <span class="card__price">от 2 500 ₽/час</span>
+            </div>
+          </div>
+
+          <div class="card reveal" data-service="2">
+            <div class="card__image">
+              <img src="images/a445106f4e8e17e307884e0d5ae1f940.jpg" alt="Подкасты и шоу" class="card__photo">
+            </div>
+            <div class="card__content">
+              <span class="card__tag new">Новое</span>
+              <h3>Подкасты и шоу</h3>
+              <p>Студийная запись разговоров, интервью и подкастов. Синхронная многодорожечная запись с шумоподавлением и профессиональным монтажом.</p>
+              <ul class="card__list"><li>✓ До 4 участников одновременно</li><li>✓ Удалённая запись через Source-Connect</li><li>✓ Монтаж, саунд-дизайн</li></ul>
+              <span class="card__price">от 3 000 ₽/час</span>
+            </div>
+          </div>
+
+          <div class="card reveal" data-service="3">
+            <div class="card__image">
+              <img src="images/1749207910.png" alt="Аудиокниги" class="card__photo">
+            </div>
+            <div class="card__content">
+              <h3>Аудиокниги</h3>
+              <p>Запись художественного и нон-фикшн контента. Редактура, выравнивание дыхания, подготовка под требования Яндекс.Книг, Литрес.</p>
+              <ul class="card__list"><li>✓ Работа с дикторами и авторами</li><li>✓ Соответствие стандартам платформ</li><li>✓ Быстрые правки и версии</li></ul>
+              <span class="card__price">от 2 000 ₽/час</span>
+            </div>
+          </div>
+
+          <div class="card reveal" data-service="4">
+            <div class="card__image">
+              <img src="images/a3be8fe31c51271690f70b6a634896d6.jpg" alt="Аренда студии" class="card__photo">
+            </div>
+            <div class="card__content">
+              <h3>Аренда студии</h3>
+              <p>Полный доступ к оборудованию и залу для самостоятельной работы. Идеально для продюсеров, звукорежиссёров и групп с собственным инженером.</p>
+              <ul class="card__list"><li>✓ Полный райдер оборудования</li><li>✓ Техническая поддержка по запросу</li><li>✓ Гибкие тарифы: час / смена / сутки</li></ul>
+              <span class="card__price">от 1 800 ₽/час</span>
+            </div>
+          </div>
+
+          <div class="card reveal" data-service="5">
+            <div class="card__image">
+              <img src="images/2.webp" alt="Сведение + Мастеринг" class="card__photo">
+            </div>
+            <div class="card__content">
+              <span class="card__tag pro">Pro</span>
+              <h3>Сведение + Мастеринг</h3>
+              <p>Финальная обработка трека: баланс, эквализация, компрессия, пространственные эффекты, Loudness под стриминговые платформы.</p>
+              <ul class="card__list"><li>✓ Hybrid workflow: analog + digital</li><li>✓ Reference tracking под жанр</li><li>✓ Deliverables для всех платформ</li></ul>
+              <span class="card__price">от 3 500 ₽/трек</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section audio-portfolio">
+      <div class="container">
+        <span class="section__subtitle reveal">Послушайте</span>
+        <h2 class="section__title reveal">Примеры работ</h2>
+        <p class="section__desc reveal">Фрагменты треков, записанных и обработанных в SoundCraft</p>
+        <div class="player-wrapper reveal">
+          <div class="player__main">
+            <div class="player__cover" id="playerCover"><span class="cover__emoji">🎵</span><div class="cover__ring"></div></div>
+            <div class="player__info">
+              <h3 id="track-title">Выберите трек</h3>
+              <span id="track-artist">SoundCraft Demo</span>
+              <span id="track-genre" class="track__genre">—</span>
+            </div>
+            <canvas id="visualizer" width="300" height="80"></canvas>
+            <div class="player__controls">
+              <button id="prev-btn" class="ctrl-btn" aria-label="Предыдущий">⏮</button>
+              <button id="play-btn" class="ctrl-btn play" aria-label="Воспроизвести">▶</button>
+              <button id="next-btn" class="ctrl-btn" aria-label="Следующий">⏭</button>
+              <button id="shuffle-btn" class="ctrl-btn" aria-label="Перемешать">🔀</button>
+            </div>
+            <div class="player__progress" id="progress-container">
+              <div class="player__bar" id="progress-bar"></div>
+              <div class="player__buffer"></div>
+            </div>
+            <div class="player__time">
+              <span id="current-time">0:00</span>
+              <span id="total-time">0:00</span>
+            </div>
+            <div class="player__volume">
+              <span>🔊</span>
+              <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.8">
+            </div>
+          </div>
+          <ul class="player__list" id="playlist"></ul>
+          <ul class="player__list" id="playlist">
+  <!-- Трек 1 -->
+  <li data-idx="0" 
+      data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" 
+      data-title="Neon Pulse" 
+      data-artist="Demo Artist 1" 
+      data-genre="Electronic">
+    <div><strong>Neon Pulse</strong><span>Demo Artist 1</span></div>
+    <span class="track__badge">Electronic</span>
+  </li>
+
+  <!-- Трек 2 -->
+  <li data-idx="1" 
+      data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" 
+      data-title="Midnight Drive" 
+      data-artist="Demo Artist 2" 
+      data-genre="Synthwave">
+    <div><strong>Midnight Drive</strong><span>Demo Artist 2</span></div>
+    <span class="track__badge">Synthwave</span>
+  </li>
+
+  <!-- Трек 3 -->
+  <li data-idx="3" 
+      data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" 
+      data-title="Studio Session #4" 
+      data-artist="SoundCraft" 
+      data-genre="Jazz">
+    <div><strong>Studio Session #4</strong><span>SoundCraft</span></div>
+    <span class="track__badge">Jazz</span>
+  </li>
+
+  <!-- Трек 4 -->
+  <li data-idx="3" 
+      data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" 
+      data-title="Bassline Theory" 
+      data-artist="Producer X" 
+      data-genre="Hip-Hop">
+    <div><strong>Bassline Theory</strong><span>Producer X</span></div>
+    <span class="track__badge">Hip-Hop</span>
+  </li>
+</ul>
+          <audio id="audio-source" preload="metadata" crossorigin="anonymous"></audio>
+        </div>
+        <div class="portfolio__categories reveal">
+          <button class="filter-btn active" data-filter="all">Все</button>
+          <button class="filter-btn" data-filter="music">Музыка</button>
+          <button class="filter-btn" data-filter="podcast">Подкасты</button>
+          <button class="filter-btn" data-filter="voiceover">Озвучка</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <span class="section__subtitle reveal">Отзывы</span>
+        <h2 class="section__title reveal">Что говорят клиенты</h2>
+        <div class="testimonials__slider reveal">
+          <div class="testimonial active">
+            <div class="testimonial__header">
+              <img src="https://placehold.co/60x60/334155/f1f5f9?text=А" alt="Анна" class="testimonial__avatar" loading="lazy">
+              <div><strong>Анна К.</strong><span>Певица, инди-поп</span></div>
+            </div>
+            <p class="testimonial__text">«Записывала в SoundCraft дебютный альбом. Инженер не просто нажал REC, а помог раскрыть вокал, подсказал с аранжировкой. Результат превзошёл ожидания!»</p>
+            <div class="testimonial__rating">★★★★★</div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial__header">
+              <img src="https://placehold.co/60x60/334155/f1f5f9?text=М" alt="Максим" class="testimonial__avatar" loading="lazy">
+              <div><strong>Максим Д.</strong><span>Подкаст «Техно-утро»</span></div>
+            </div>
+            <p class="testimonial__text">«Перешли в SoundCraft после года записи дома. Разница — небо и земля. Чистый звук, удобный монтаж, и гости в восторге от атмосферы.»</p>
+            <div class="testimonial__rating">★★★★★</div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial__header">
+              <img src="https://placehold.co/60x60/334155/f1f5f9?text=Е" alt="Елена" class="testimonial__avatar" loading="lazy">
+              <div><strong>Елена В.</strong><span>Автор аудиокниг</span></div>
+            </div>
+            <p class="testimonial__text">«Записала 3 книги в этой студии. Команда помогает с дикцией, монтажом, соблюдением требований платформ. Всё чётко, профессионально, без нервов.»</p>
+            <div class="testimonial__rating">★★★★★</div>
+          </div>
+          <div class="slider__controls">
+            <button class="slider__btn prev" aria-label="Назад">❮</button>
+            <div class="slider__dots"></div>
+            <button class="slider__btn next" aria-label="Вперёд">❯</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section team">
+      <div class="container">
+        <span class="section__subtitle reveal">Команда</span>
+        <h2 class="section__title reveal">Люди, которые создают звук</h2>
+        <div class="team__grid">
+          <div class="team-card reveal">
+            <div class="team-card__photo">
+              <img src="images/portrait-man-singing-with-music-microphone_265223-37904.jpg" alt="Алексей" loading="lazy">
+              <div class="team-card__overlay"><a href="#" class="social-link">vk</a><a href="#" class="social-link">max</a></div>
+            </div>
+            <div class="team-card__info"><h3>Алексей Соколов</h3><span class="team-card__role">Главный инженер</span><p>12 лет в индустрии. Работал с артистами топ-100 чартов. Эксперт по аналоговому оборудованию.</p></div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-card__photo">
+              <img src="images/ii-art-neiroset-muzyka-skripka-muzykalnyi-instrument-devushk.webp" alt="Мария" loading="lazy">
+              <div class="team-card__overlay"><a href="#" class="social-link">vk</a><a href="#" class="social-link">max</a></div>
+            </div>
+            <div class="team-card__info"><h3>Мария Волкова</h3><span class="team-card__role">Продюсер / Вокальный коуч</span><p>Помогает артистам раскрыть потенциал. Специализация: поп, инди, саундтреки.</p></div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-card__photo">
+              <img src="images/man-playing-guitar-his-car-while-road-trip_23-2148851233.avif" alt="Дмитрий" loading="lazy">
+              <div class="team-card__overlay"><a href="#" class="social-link">vk</a><a href="#" class="social-link">max</a></div>
+            </div>
+            <div class="team-card__info"><h3>Дмитрий Орлов</h3><span class="team-card__role">Саунд-дизайнер</span><p>Создаёт уникальные текстуры и атмосферы для подкастов, игр и медиа-проектов.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="container">
+        <span class="section__subtitle reveal">Вопросы</span>
+        <h2 class="section__title reveal">Частые вопросы</h2>
+        <div class="faq__grid reveal">
+          <details class="faq-item"><summary><span>Как подготовиться к записи?</span><span class="faq-toggle">+</span></summary><div class="faq-answer"><p>Пришлите демо-версию трека за 2-3 дня до сессии. Для вокала: выспитесь, избегайте молочных продуктов перед записью, возьмите воду. Для инструментов: проверьте строй, замените струны при необходимости.</p></div></details>
+          <details class="faq-item"><summary><span>Можно ли прийти со своим инженером?</span><span class="faq-toggle">+</span></summary><div class="faq-answer"><p>Да, мы предоставляем аренду студии с полным доступом к оборудованию. Ваш инженер работает самостоятельно, при необходимости наша техподдержка на связи.</p></div></details>
+          <details class="faq-item"><summary><span>Сколько времени занимает сведение трека?</span><span class="faq-toggle">+</span></summary><div class="faq-answer"><p>Стандартный срок — 3-5 рабочих дней. Срочные заказы (24-48 часов) обсуждаются индивидуально. В стоимость входит 2 раунда правок.</p></div></details>
+          <details class="faq-item"><summary><span>Работаете ли вы удалённо?</span><span class="faq-toggle">+</span></summary><div class="faq-answer"><p>Да! Запись вокала/инструментов требует присутствия, но сведение, мастеринг и консультации проводим онлайн. Используем Source-Connect, Zoom, AnyDesk.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing-highlight">
+      <div class="container">
+        <div class="pricing-card reveal">
+          <div class="pricing-card__header"><h3>Стартовый пакет</h3><span class="pricing-card__price">9 900 ₽ <small>/ сессия</small></span></div>
+          <ul class="pricing-card__list">
+            <li>✓ 3 часа записи (вокал или инструмент)</li>
+            <li>✓ Базовый компинг и редактирование</li>
+            <li>✓ Предварительное сведение</li>
+            <li>✓ Экспорт в WAV/MP3</li>
+            <li>✓ Консультация по дальнейшим шагам</li>
+          </ul>
+          <a href="#contacts" class="btn btn--primary btn--full">Заказать пакет</a>
+          <p class="pricing-card__note">* Идеально для демо, каверов, первых релизов</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section contacts">
+      <div class="container contacts__inner">
+        <div class="contacts__info reveal">
+          <span class="section__subtitle">Связаться</span>
+          <h2 class="section__title">Готовы создать что-то крутое?</h2>
+          <div class="contact-grid">
+            <div class="contact-item"><span class="contact-icon">📍</span><div><strong>Адрес</strong><p>г. Ставрополь, ул. Ставропольская 8к1</p><a href="https://maps.google.com" target="_blank" rel="noopener" class="link-sm">Показать на карте →</a></div></div>
+            <div class="contact-item"><span class="contact-icon">🕒</span><div><strong>Режим работы</strong><p>Пн–Вс: 10:00 – 23:00</p><span class="text-sm text-muted">Запись за 24 часа</span></div></div>
+            <div class="contact-item"><span class="contact-icon">📞</span><div><strong>Телефон</strong><p>+7 (999) 123-45-67</p><a href="tel:+79991234567" class="link-sm">Написать в MAX →</a></div></div>
+            <div class="contact-item"><span class="contact-icon">✉️</span><div><strong>Email</strong><p>booking@soundcraft.studio</p><span class="text-sm text-muted">Отвечаем в течение 2 часов</span></div></div>
+          </div>
+          <div class="socials">
+            <a href="#" class="social-btn vk" aria-label="VK">VK</a>
+            <a href="#" class="social-btn max" aria-label="MAX">MAX</a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <h3>Оставить заявку</h3>
+          <p class="form__hint">Заполните форму, и мы свяжемся с вами в течение 2 часов</p>
+          <div class="form__group"><label for="name">Ваше имя *</label><input type="text" id="name" name="name" placeholder="Александр" required></div>
+          <div class="form__group"><label for="email">Email *</label><input type="email" id="email" name="email" placeholder="hello@example.com" required></div>
+          <div class="form__group"><label for="phone">Телефон</label><input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__"></div>
+          <div class="form__group"><label for="service">Интересующая услуга</label>
+            <select id="service" name="service"><option value="">Выберите...</option><option value="vocal">Запись вокала</option><option value="instruments">Запись инструментов</option><option value="podcast">Подкаст</option><option value="audiobook">Аудиокнига</option><option value="rental">Аренда студии</option><option value="mixing">Сведение / Мастеринг</option></select>
+          </div>
+          <div class="form__group"><label for="message">Сообщение *</label><textarea id="message" name="message" rows="4" placeholder="Расскажите о вашем проекте..." required></textarea></div>
+          <label class="checkbox"><input type="checkbox" required><span>Согласен на обработку персональных данных</span></label>
+          <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="#home" class="logo footer__logo">SoundCraft<span class="dot">.</span></a>
+        <p>Создаём звук, который хочется слушать снова и снова. Качественная запись, честные цены, творческая атмосфера.</p>
+        <div class="footer__socials"><a href="#" aria-label="VK">VK</a><a href="#" aria-label="MAX">MAX</a></div>
+      </div>
+      <div class="footer__col"><h4>Навигация</h4><ul><li><a href="#about">О нас</a></li><li><a href="#services">Услуги</a></li><li><a href="#portfolio">Портфолио</a></li><li><a href="#team">Команда</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contacts">Контакты</a></li></ul></div>
+      <div class="footer__col"><h4>Информация</h4><ul><li><a href="#">Политика конфиденциальности</a></li><li><a href="#">Договор оферты</a></li><li><a href="#">Подготовка к сессии</a></li><li><a href="#">Блог</a></li><li><a href="#">Вакансии</a></li></ul></div>
+      <div class="footer__col"><h4>Контакты</h4><ul><li><a href="tel:+79991234567">+7 (999) 123-45-67</a></li><li><a href="mailto:booking@soundcraft.studio">booking@soundcraft.studio</a></li><li>г. Ставрополь, ул. Ставропольская 8к1</li></ul></div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 SoundCraft Studio. Все права защищены.</p>
+      <p class="footer__dev">Разработано для портфолио • <a href="#">Исходный код</a></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="serviceModal">
+    <div class="modal__overlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Закрыть">&times;</button>
+      <h2 class="modal__title" id="modal-title"></h2>
+      <div class="modal__block"><h4>📝 Описание</h4><p id="modal-desc"></p></div>
+      <div class="modal__block"><h4>🎚️ Оборудование</h4><div class="modal__equip-list" id="modal-equip"></div></div>
+      <div class="modal__block pricing"><h4>💰 Стоимость</h4><div id="modal-pricing-container"></div></div>
+      <a href="#contacts" class="btn btn--primary btn--full modal__cta">Записаться на сессию</a>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
